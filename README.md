@@ -15,4 +15,5 @@ Retransmissão via RTSP para reduzir o número de conexões com sua câmera
 Suporte WebRTC e MSE para visualização ao vivo de baixa latência
 
 #Documentação
+
 Veja a documentação em https://docs.frigate.video
